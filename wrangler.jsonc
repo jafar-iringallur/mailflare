@@ -85,6 +85,9 @@
 	"vars": {
 		"APP_URL": "https://inbox.jafar.co.in",
 		"MAILFLARE_STORAGE": "b2",
+		// Web Push (phone and browser notifications). The private key is the VAPID_PRIVATE_KEY Worker secret.
+		"VAPID_PUBLIC_KEY": "BJVhZUkkvR99zs2mTq8jRRi9QLe61LtyipLkO7ZJHIKBJRswN5bATQ7zyb3h3nRMEsWxb6XLq5v5WSz5SzIrnck",
+		"VAPID_SUBJECT": "mailto:admin@jafar.co.in",
 	},
 	"send_email": [
 		{
