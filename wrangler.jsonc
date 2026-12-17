@@ -75,6 +75,14 @@
 		"traces": { "enabled": false },
 	},
 	"upload_source_maps": true,
+	// Custom domain and storage for jafar.co.in (Backblaze B2 replaces R2).
+	"routes": [
+		{ "pattern": "inbox.jafar.co.in", "custom_domain": true },
+	],
+	"vars": {
+		"APP_URL": "https://inbox.jafar.co.in",
+		"MAILFLARE_STORAGE": "b2",
+	},
 	"send_email": [
 		{
 			"name": "EMAIL",
@@ -87,12 +95,6 @@
 			"binding": "DB",
 			"database_name": "mailflare",
 			"migrations_dir": "drizzle/migrations",
-		},
-	],
-	"r2_buckets": [
-		{
-			"binding": "BUCKET",
-			"bucket_name": "mailflare-raw",
 		},
 	],
 	"queues": {
