@@ -93,7 +93,9 @@
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "mailflare",
+			"database_name": "mailflare-apac",
+			// Asia-Pacific database, close to India (the first one was auto-created in Western Europe).
+			"database_id": "6d9439b3-0b1c-4cd4-8235-afeab3e49060",
 			"migrations_dir": "drizzle/migrations",
 		},
 	],
