@@ -75,6 +75,8 @@
 		"traces": { "enabled": false },
 	},
 	"upload_source_maps": true,
+	// Run the Worker next to the D1 database, so the many queries per request stay short.
+	"placement": { "mode": "smart" },
 	// Custom domain and storage for jafar.co.in (Backblaze B2 replaces R2).
 	"routes": [
 		{ "pattern": "inbox.jafar.co.in", "custom_domain": true },
