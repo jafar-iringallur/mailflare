@@ -75,8 +75,9 @@
 		"traces": { "enabled": false },
 	},
 	"upload_source_maps": true,
-	// Run the Worker next to the D1 database, so the many queries per request stay short.
-	"placement": { "mode": "smart" },
+	// Run the Worker next to the Asia-Pacific D1 database (Singapore), so the many queries per request stay short.
+	// Smart Placement needs more traffic than one mailbox makes, so the region is pinned instead.
+	"placement": { "region": "aws:ap-southeast-1" },
 	// Custom domain and storage for jafar.co.in (Backblaze B2 replaces R2).
 	"routes": [
 		{ "pattern": "inbox.jafar.co.in", "custom_domain": true },
